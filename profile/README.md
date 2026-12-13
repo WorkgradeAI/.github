@@ -1,0 +1,26 @@
+# Workgrade
+
+**Can AI finish a job when the facts change halfway through?**
+
+A guest changes rooms. The price changes too. An AI gets the final balance right, then tries to send the guest the wrong room and amount. Should the system let it close the books?
+
+[Replay that decision](https://workgrade.org/shift/?model=gpt-6.2-astra&mode=handoff&turn=5&desk=hospitality&utm_source=github&utm_medium=referral&utm_campaign=profile#replay) · [Find a model](https://workgrade.org/results/?utm_source=github&utm_medium=referral&utm_campaign=profile) · [Compare two setups](https://huggingface.co/spaces/Cryptojim/Workgrade)
+
+## What we measure
+
+We test AI on simulated jobs in finance, construction, hospitality and operations. The checks cover which record it used, whether its math was right, whether it had approval and what happened after it acted.
+
+In one simulated hotel renovation, 17 of 27 AI setups passed all 20 checks with the full work history. Four passed with a note of up to 160 characters and fresh records. Each setup ran once per condition on one property. The handoff also asked the model to write the note. [Read the study and its limits](https://workgradeai.substack.com/p/the-numbers-were-right-the-hotel).
+
+## Work with the data
+
+| If you want to… | Start here |
+| --- | --- |
+| Inspect or run the 72 open development cases | [GitHub release](https://github.com/WorkgradeAI/workgrade-benchmarks/releases/tag/v1.0.0) or [Hugging Face dataset](https://huggingface.co/datasets/Cryptojim/workgrade) |
+| Understand the first 12 measured scenarios | [Core report](https://github.com/WorkgradeAI/workgrade-benchmarks/blob/v1.0.0/REPORT.md) |
+| Verify a score | [Method](https://workgrade.org/methodology/) and [signed index](https://workgrade.org/api/v1/model-tests.json) |
+| Report a grading error | [Open an issue](https://github.com/WorkgradeAI/workgrade-benchmarks/issues) with a case ID and a fictional example |
+
+[Utlyze](https://www.utlyze.com/) founded and maintains Workgrade. Utlyze also builds ofONE, which appears in some experiments. Workgrade accepts no paid rankings.
+
+[RSS](https://workgrade.org/results/feed.xml) · [X](https://x.com/WorkgradeAI) · [LinkedIn](https://www.linkedin.com/showcase/workgradeai/) · [Substack](https://workgradeai.substack.com/)
