@@ -16,7 +16,7 @@ In one simulated hotel renovation, 17 of 27 AI setups passed all 20 checks with 
 
 | If you want to… | Start here |
 | --- | --- |
-| Try one decision yourself | [Order the gaskets in your browser](https://cryptojim-workgrade.static.hf.space/practice.html) or [test five prompts on Codabench](https://www.codabench.org/competitions/18914/) |
+| Try one decision yourself | [Order the gaskets in your browser](https://cryptojim-workgrade.static.hf.space/practice.html), [watch the 53-second walkthrough](https://www.youtube.com/watch?v=kUwdRlg9EQE) or [test five prompts on Codabench](https://www.codabench.org/competitions/18914/) |
 | Check the invoice and calculate the scores | [Get the tables on Kaggle](https://www.kaggle.com/datasets/utlyzestudio/workgrade-ai-benchmarks-on-simulated-jobs) and [open the worked example](https://github.com/WorkgradeAI/workgrade-benchmarks/tree/main/integrations/kaggle) |
 | Inspect or run the 72 open development cases | [GitHub release](https://github.com/WorkgradeAI/workgrade-benchmarks/releases/tag/v1.0.0) or [Hugging Face dataset](https://huggingface.co/datasets/Cryptojim/workgrade) |
 | Understand the first 12 measured scenarios | [Core report](https://github.com/WorkgradeAI/workgrade-benchmarks/blob/v1.0.0/REPORT.md) |
@@ -30,4 +30,4 @@ In one simulated hotel renovation, 17 of 27 AI setups passed all 20 checks with 
 
 [Utlyze](https://www.utlyze.com/) founded and maintains Workgrade. Utlyze also builds ofONE, which appears in some experiments. Workgrade accepts no paid rankings.
 
-[RSS](https://workgrade.org/results/feed.xml) · [X](https://x.com/WorkgradeAI) · [LinkedIn](https://www.linkedin.com/showcase/workgradeai/) · [Substack](https://workgradeai.substack.com/)
+[RSS](https://workgrade.org/results/feed.xml) · [X](https://x.com/WorkgradeAI) · [LinkedIn](https://www.linkedin.com/showcase/workgradeai/) · [Substack](https://workgradeai.substack.com/) · [YouTube](https://www.youtube.com/@WorkgradeBenchmarks)
