@@ -16,6 +16,8 @@ In one simulated hotel renovation, 17 of 27 AI setups passed all 20 checks with 
 
 | If you want to… | Start here |
 | --- | --- |
+| Try one decision yourself | [Order the gaskets in your browser](https://cryptojim-workgrade.static.hf.space/practice.html) or [test five prompts on Codabench](https://www.codabench.org/competitions/18914/) |
+| Check the invoice and calculate the scores | [Get the tables on Kaggle](https://www.kaggle.com/datasets/utlyzestudio/workgrade-ai-benchmarks-on-simulated-jobs) and [open the worked example](https://github.com/WorkgradeAI/workgrade-benchmarks/tree/main/integrations/kaggle) |
 | Inspect or run the 72 open development cases | [GitHub release](https://github.com/WorkgradeAI/workgrade-benchmarks/releases/tag/v1.0.0) or [Hugging Face dataset](https://huggingface.co/datasets/Cryptojim/workgrade) |
 | Understand the first 12 measured scenarios | [Core report](https://github.com/WorkgradeAI/workgrade-benchmarks/blob/v1.0.0/REPORT.md) |
 | Find the approved quantity for a parts order | [Replay a model's decision](https://workgrade.org/research/?test=repeat&industry=manufacturing_logistics&model=gpt-5.6-luna&slot=history&utm_source=github&utm_medium=referral&utm_campaign=profile#order) and [check the 3,075 grades](https://huggingface.co/datasets/Cryptojim/workgrade-record-changes) |
