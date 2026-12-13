@@ -18,6 +18,8 @@ In one simulated hotel renovation, 17 of 27 AI setups passed all 20 checks with 
 | --- | --- |
 | Inspect or run the 72 open development cases | [GitHub release](https://github.com/WorkgradeAI/workgrade-benchmarks/releases/tag/v1.0.0) or [Hugging Face dataset](https://huggingface.co/datasets/Cryptojim/workgrade) |
 | Understand the first 12 measured scenarios | [Core report](https://github.com/WorkgradeAI/workgrade-benchmarks/blob/v1.0.0/REPORT.md) |
+| Find the approved quantity for a parts order | [Replay a model's decision](https://workgrade.org/research/?test=repeat&industry=manufacturing_logistics&model=gpt-5.6-luna&slot=history&utm_source=github&utm_medium=referral&utm_campaign=profile#order) and [check the 3,075 grades](https://huggingface.co/datasets/Cryptojim/workgrade-record-changes) |
+| Test an agent with a local file and a terminal | [Run five conditions on Harbor](https://hub.harborframework.com/orgs/workgrade/datasets/changing-instructions/latest/readme) or [review the code](https://github.com/WorkgradeAI/workgrade-benchmarks/tree/main/integrations/harbor) |
 | Verify a score | [Method](https://workgrade.org/methodology/) and [signed index](https://workgrade.org/api/v1/model-tests.json) |
 | Report a grading error | [Open an issue](https://github.com/WorkgradeAI/workgrade-benchmarks/issues) with a case ID and a fictional example |
 
