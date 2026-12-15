@@ -18,7 +18,15 @@ We reversed the order of the records on 15 simulated jobs. Across 29 model setup
 
 A crew arrived at 9:12 a.m. A model correctly rebooked the visit but entered 552 minutes after 8 a.m. The answer was 72. [Check the time calculation and all 900 decisions from 12 local trials](https://openenv.workgrade.org/runs/?utm_source=github&utm_medium=referral&utm_campaign=profile).
 
+## Which note still applies?
+
+A hotel guest used to ask for an upper floor. On their latest visit they asked for garden level. [Pick the right note for each question](https://openenv.workgrade.org/notes/?q=eed63e86c10e8be930bf&utm_source=github&utm_medium=referral&utm_campaign=profile#exercise) and see which one the search models chose.
+
+Across 90 fictional customer accounts, BGE Small got **317 of 360 searches right**. When we asked for both the current and the earlier instruction, it got **both right for 50 of 90 accounts**. [Read the study](https://workgrade.org/reports/paired-reranking/?utm_source=github&utm_medium=referral&utm_campaign=profile) or [replay the comparison in Python](https://github.com/WorkgradeAI/workgrade-benchmarks/tree/main/studies/note-reranking/paper#check-the-saved-scores-offline).
+
 ## Work with the data
+
+[Workgrade on Hugging Face](https://huggingface.co/Workgrade) introduces the tests. [Open the collection](https://huggingface.co/collections/Workgrade/try-the-workgrade-tests) for all five datasets and both practice tools.
 
 | If you want to… | Start here |
 | --- | --- |
